@@ -42,7 +42,7 @@ def create_app():
     result_label = tk.Label(root, text="GPA: 0.00", font=("Arial", 14))
     result_label.grid(row=4, column=0, columnspan=3)
     
-#AI was used to for this part in order to understand the tk.button and the lambda.
+#AI was used to for this part in order to understand and generate the tk.button and the lambda.
     tk.Button(input_frame, text="Add Course",
         command=lambda: logic.add_course(
             course_entry, credits_entry, grade_combo,
