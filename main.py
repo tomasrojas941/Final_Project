@@ -1,6 +1,6 @@
 "main.py will start the app"
 "GPACalulatorApp.py will build the GUI"
-"logic.py deals with the actioons like add, remove and calculate"
+"logic.py deals with the actions like add, remove and calculate"
 
 from GPACalculatorApp import create_app
 
